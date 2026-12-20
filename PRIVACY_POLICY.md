@@ -1,59 +1,43 @@
 # Privacy Policy - Shooter's Eye
 
-Effective date: 2026-04-23
+Effective date: December 20, 2026
 
-Shooter's Eye is a local-first video analysis application. This policy describes what information the app processes, where it is stored, and how it is used.
+This policy covers Shooter's Eye for Windows (Microsoft Store) and Android (Google Play), including Shooter's Eye Lite. Shooter's Eye processes videos on your device. You do not need a Shooter's Eye account to record, review, analyze or export a run.
 
-## What The App Processes
-- Videos and media files that you choose to import.
-- Project data you create, such as annotations, split markers, trim settings, and clip ordering.
-- Exported videos that you choose to create.
-- Legacy session recording clips from earlier builds, if present in existing projects.
+## What the app uses and why
 
-## How Data Is Used
-- Data is used only to provide app features such as analysis, comparison, and export.
-- Shooter's Eye does not use your media to build advertising profiles.
+- **Video and audio:** The app reads the media you select or accept from a recording. It uses the picture and sound for playback, waveform generation, shot and start-beep detection, timing, trimming and export. Footage may contain identifiable people, voices and information about where you recorded it.
+- **Sessions and preferences:** The app stores information such as file names and paths, timestamps, settings, drawings, markers, scores, split times and recovery information so you can edit and reopen sessions.
+- **Performance tracking:** If you tag a run, the app stores its tag, notes, timing and scoring information separately so you can compare runs and view trends.
+- **Diagnostics:** Media processing can create local logs that include file paths, device or codec details and error messages. Review these before sharing them with support.
 
-## Where Data Is Stored
-- Project and working data are stored locally on your device.
-- Temporary files may be created during recording, waveform processing, or export, and may be cleaned up automatically.
-- Exported files are written only to locations you select.
+## How media enters and leaves the app
 
-## Network And Data Transfer
-- Shooter's Eye core features do not require a cloud account.
-- Shooter's Eye does not upload project media to a Shooter's Eye-operated backend service by default.
+**Android:** Import uses Android's system picker to access the clips you choose, without requiring access to your entire media library. Record New Run opens a separate camera app. That app handles camera and microphone permissions and may keep its own copy. When you accept a recording, Shooter's Eye uses the returned clip, including any recorded sound, and saves a session. The app may retain a temporary file reference to recover an interrupted import. It does not independently activate the camera or microphone in the background.
 
-## Microphone And Audio Capture
-- Microphone input is temporarily disabled in the current build.
-- Shooter's Eye does not require microphone permission while this temporary restriction is in place.
-- App audio capture may require local device configuration on supported platforms.
+**Windows:** You choose files to import, analyze or compare. The app can process audio tracks and recordings already present in those files or older sessions. Processing recorded audio does not require live microphone access.
 
-## Sharing And Sale Of Data
-- Shooter's Eye does not sell personal data.
-- Shooter's Eye does not share project media with third parties for marketing.
-- Local processing may involve platform and runtime components on your device (for example, operating system media APIs and FFmpeg).
+**Exports:** You choose where to save exported files. They may include audio, visible annotations, timing and scores. If you choose a cloud provider, synced folder or sharing service, that provider may receive a copy under its own privacy terms. Review exports before sharing them.
 
-## Third-Party Components
-- Shooter's Eye includes FFmpeg runtime components. See [FFMPEG-GPL-NOTICE.md](FFMPEG-GPL-NOTICE.md).
+## Storage, security and deletion
 
-## Retention And Deletion
-- Saved projects remain on your device until you delete them.
-- Exported videos remain where you save them until you delete them.
-- Uninstalling the app may not automatically remove all user-created files in locations outside the app's managed storage.
+Shooter's Eye stores managed media copies, session files, performance records and preferences locally. It relies on operating system access controls and app-specific storage. Protect your device, backups and shared folders. Depending on your settings, operating system backup, device transfer or file synchronization services may copy this data to another device or cloud storage.
 
-## Security
-- Shooter's Eye relies on your operating system and local file permissions for data protection.
-- You are responsible for securing your device and any exported files.
+- Saved sessions remain until deleted. Use the session menu to delete a session. Delete tagged records separately in Performance Tracker. Removing a session does not necessarily remove a recovery snapshot, performance record, original clip or export.
+- Temporary files, cached copies, logs and recovery data can remain until replaced or cleared. Clearing app storage or resetting the app can erase local work. Back up anything you want to keep first.
+- Delete original files, exported copies and backups separately using the relevant file manager, camera app or provider. Uninstalling Shooter's Eye does not necessarily remove those copies.
+
+## Transfers, services and support
+
+Shooter's Eye does not automatically send your media or performance records to a Shooter's Eye server for analysis. It does not sell personal data or use your footage to build advertising profiles. Playback and analysis use local software, including operating system media services and FFmpeg. The Microsoft Store, Google Play, camera apps, backup services and file providers operate under their own privacy policies. Opening an external link contacts the website you visit.
+
+If you email support, the publisher receives your email address, message and any attachments you choose to include. These are used to respond to your request and troubleshoot problems, and retained as needed to resolve the request and meet legal obligations. Email providers process that correspondence. You do not need to send footage to report a problem. Only share material you have permission to share.
 
 ## Children's Privacy
 - Shooter's Eye is not directed to children under 13 and does not intentionally collect personal information from children.
 
-## Changes To This Policy
-- This policy may be updated for product, legal, or store compliance reasons.
-- The "Effective date" above reflects the latest revision.
+## Changes and contact
 
-## Contact
-For privacy questions or requests, use the publisher support channel listed with Shooter's Eye in the app listing.
+We update this policy and its effective date when our practices change. For privacy questions or requests, including deletion of support correspondence, contact the Shooter's Eye publisher at [shooters_eye@outlook.com](mailto:shooters_eye@outlook.com). The publisher cannot remotely delete files stored only on your device.
 
-## Microsoft Store Listing
-The Microsoft Store listing should provide a public HTTPS link to this privacy policy.
+The same policy is available for both stores at [Shooter's Eye Privacy Policy](https://rt-ghost6.github.io/shooterseye_legal/PRIVACY_POLICY).
